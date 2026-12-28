@@ -1,0 +1,6 @@
+{
+  "name": "BiznesPilot AI",
+  "description": "Twój biznes. Nasza inteligencja. Wspólny rozwój. Wielofirmowa platforma SaaS do zarządzania firmą przy pomocy wyspecjalizowanych agentów AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
